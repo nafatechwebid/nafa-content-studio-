@@ -1,0 +1,9 @@
+name = "nafa-content-studio"
+main = "worker.js"
+compatibility_date = "2025-06-01"
+
+[ai]
+binding = "AI"
+
+[vars]
+GEMINI_MODEL = "gemini-2.5-flash"
