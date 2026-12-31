@@ -8,4 +8,5 @@ binding = "AI"
 [[d1_databases]]
 binding = "DB"
 database_name = "nafa-studio"
-database_id = "GANTI-DENGAN-DATABASE-ID"
+database_id = "e7f6d7ea-43fb-4905-bf0c-235d9cf32d0e"
+
